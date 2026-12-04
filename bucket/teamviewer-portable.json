@@ -1,5 +1,5 @@
 {
-    "version": "15.83.3",
+    "version": "15.84.6",
     "description": "Remote control, desktop sharing, online meetings, web conferencing and file transfer between computers",
     "homepage": "https://www.teamviewer.com",
     "license": {
@@ -7,7 +7,7 @@
         "url": "https://www.teamviewer.com/en/eula/"
     },
     "url": "https://download.teamviewer.com/download/version_15x/TeamViewerPortable.zip",
-    "hash": "a7593b10da5864ded8db75f0c31f4a04669afc6d927635110ca15d993c5f6fe3",
+    "hash": "24985f0114adcb947fd21f473dbd95e500d9bd5656cc2cfe693504abc02a2cd8",
     "bin": "teamviewer.exe",
     "shortcuts": [
         [
